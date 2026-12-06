@@ -111,3 +111,7 @@ Please review our [PR Template](.github/PULL_REQUEST_TEMPLATE.md) before submitt
 
 ## 📄 License
 MIT License © Pranav H
+
+---
+
+Built by **[Pranav H](https://pranav-nexus.github.io/)** — [Portfolio](https://pranav-nexus.github.io/)
